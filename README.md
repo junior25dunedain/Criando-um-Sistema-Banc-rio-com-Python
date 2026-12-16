@@ -12,8 +12,8 @@ Este projeto implementa um sistema bancário simples em Python, permitindo opera
 ## 🔧 Regras de Operação
 
 1. **Depósitos devem ser positivos**.
-2. **Saques estão limitados a R$ 500 por operação**.
-3. **O número máximo de saques diários é 3**.
+2. **Saques estão limitados a R$ 1000 por operação**.
+3. **O número máximo de saques diários é 5**.
 4. **O saldo deve ser suficiente para o saque desejado**.
 5. **O extrato exibe todas as movimentações realizadas**.
 
