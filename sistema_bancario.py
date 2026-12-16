@@ -99,7 +99,7 @@ class Conta:
         return True
 
 class ContaCorrente(Conta):
-    def __init__(self, numero, cliente,limite=500,limite_saq=3):
+    def __init__(self, numero, cliente,limite=1000,limite_saq=5):
          super().__init__(numero, cliente)
          self.limite = limite
          self.limite_saques = limite_saq
